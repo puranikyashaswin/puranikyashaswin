@@ -21,6 +21,7 @@
 Rust (<a href="https://github.com/rust-lang/rust/pull/166196">#166196</a>),
 TransformerLens (<a href="https://github.com/TransformerLensOrg/TransformerLens/pull/1479">#1479</a>, <a href="https://github.com/TransformerLensOrg/TransformerLens/pull/1162">#1162</a>),
 SAELens (<a href="https://github.com/decoderesearch/SAELens/pull/627">#627</a>, <a href="https://github.com/decoderesearch/SAELens/pull/628">#628</a>),
-n8n (<a href="https://github.com/n8n-io/n8n/pull/25105">#25105</a>)</p>
+n8n (<a href="https://github.com/n8n-io/n8n/pull/25105">#25105</a>),
+QEMU (<a href="https://github.com/qemu/qemu/commit/d639f909a00ef9ca1fd367854149158e46fdad22">d639f90</a>)</p>
 
 <p align="center"><a href="https://yashaswinsharma.vercel.app/">website</a> &middot; <a href="https://x.com/yashaswinsharma">X</a> &middot; <a href="https://www.linkedin.com/in/puranikyashaswin">LinkedIn</a> &middot; <a href="mailto:puranikyashaswinsharma@gmail.com">email</a></p>
